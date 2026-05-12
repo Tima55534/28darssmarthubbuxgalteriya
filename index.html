@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nomoddiy Aktivlar - 28 Dars</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-green: #D2FF28;
+            --tech-green: #D2FF28;
+            --dark-bg: #1a1a1a;
+            --text-white: #ffffff;
+            --text-muted: rgba(255, 255, 255, 0.7);
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-white);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-image:
+                radial-gradient(circle at 10% 20%, rgba(210, 255, 40, 0.05) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(210, 255, 40, 0.05) 0%, transparent 40%);
+        }
+
+        @media (min-width: 1024px) {
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                overflow: hidden;
+            }
+
+            .slides-container {
+                width: 960px;
+                height: 1080px;
+                max-height: 95vh;
+                aspect-ratio: 960 / 1080;
+                border: 2px solid rgba(210, 255, 40, 0.3);
+                border-radius: 20px;
+                box-shadow: 0 0 100px rgba(0, 0, 0, 0.8), 0 0 30px rgba(210, 255, 40, 0.1);
+                margin: auto;
+                position: relative;
+                overflow: hidden;
+            }
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: var(--primary-green);
+            margin: 0;
+            padding: 0;
+        }
+
+        .highlight {
+            color: var(--primary-green);
+            font-weight: 800;
+        }
+
+        .glass-box {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-top: 1px solid rgba(210, 255, 40, 0.2);
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);
+            width: 100%;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            font-size: 3rem;
+            font-weight: 800;
+            text-align: center;
+            color: var(--primary-green);
+            margin-bottom: 20px;
+        }
+
+        .topic-subheader {
+            font-size: 2.2rem;
+            font-weight: 700;
+            text-align: center;
+            color: #ffffff;
+            margin-bottom: 20px;
+        }
+
+        .calc-step {
+            background: rgba(210, 255, 40, 0.05);
+            border-left: 5px solid var(--primary-green);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            font-size: 1.3rem;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="slides-container">
+        <!-- Slide 1: Intro -->
+        <div class="slide active" id="slide-1">
+            <div class="bg-shape bg-shape-1"></div>
+            <div class="section-header">4-BO‘LIM: AKTIVLAR HISOBI</div>
+            <div class="section-header" style="font-size: 2rem; opacity: 0.8; margin-top: -10px;">28-dars</div>
+            <h1 class="topic-subheader" style="font-size: 3.5rem;">Nomoddiy aktivlar tushunchasi va ularning
+                amortizatsiyasi</h1>
+            <div class="bg-shape bg-shape-2"></div>
+        </div>
+
+        <!-- Slide 2: Nomoddiy aktivlar (NA) tushunchasi -->
+        <div class="slide" id="slide-2">
+            <h2>Nomoddiy aktivlar (NA) tushunchasi</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step" style="text-align: center; font-size: 1.5rem;">
+                    Nomoddiy aktivlar (NA) — bu <strong class="highlight">moddiy-ashyoviy ko‘rinishga ega
+                        bo‘lmagan</strong>, lekin korxonaga uzoq muddat davomida (12 oydan ortiq) daromad keltiradigan
+                    aktivlardir.
+                </div>
+                <div class="calc-step"
+                    style="text-align: center; border: 1px dashed var(--primary-green); border-left: none; background: rgba(210, 255, 40, 0.1);">
+                    <strong class="highlight" style="font-size: 1.4rem;">Huquqiy asos:</strong><br>
+                    Ularning hisobi <strong class="highlight">7-sonli BHMS</strong> "Nomoddiy aktivlar" va <strong
+                        class="highlight">Soliq kodeksining 306, 307-moddalari</strong> bilan tartibga solinadi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Nomoddiy aktivlarga nimalar kiradi? -->
+        <div class="slide" id="slide-3">
+            <h2>Nomoddiy aktivlarga nimalar kiradi?</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <p style="text-align: center; font-size: 1.3rem; margin-bottom: 20px;">Aktiv nomoddiy aktiv deb tan
+                    olinishi uchun u identifikatsiyalanishi (ajratilishi) va korxona nazoratida bo‘lishi kerak.</p>
+                <div class="calc-step">
+                    <strong class="highlight">Dasturiy ta’minotlar:</strong> Masalan, 1C dasturi, operatsion tizimlar
+                    yoki maxsus litsenziyalar.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Intellektual mulk:</strong> Patentlar, mualliflik huquqlari, ixtirolar.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Savdo belgilari:</strong> Brendlar va tovar belgilari.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Huquqlar:</strong> Yer uchastkasidan foydalanish huquqi.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Gudvill (Firma nufuzi):</strong> Korxonani sotib olishda uning bozor
+                    qiymati va balans qiymati o‘rtasidagi ijobiy farq.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: Nomoddiy aktivlar amortizatsiyasi -->
+        <div class="slide" id="slide-4">
+            <h2>Nomoddiy aktivlar amortizatsiyasi</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step" style="text-align: center; font-size: 1.4rem;">
+                    Nomoddiy aktivlar qiymati ham asosiy vositalar kabi vaqt o‘tishi bilan xarajatga chiqariladi. Faqat
+                    NAda bu jarayon "eskirish" emas, balki <strong class="highlight">"amortizatsiya"</strong> deb
+                    ataladi.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Muddatni belgilash:</strong><br>
+                    Amortizatsiya muddati aktivning amal qilish muddati (masalan, litsenziya muddati) bo‘yicha
+                    belgilanadi. Agar muddatni aniqlash imkoni bo‘lmasa, Soliq kodeksiga ko‘ra odatda <strong
+                        class="highlight">5 yil (60 oy)</strong> qilib olinadi.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">Boshlanishi:</strong><br>
+                    Aktiv foydalanishga topshirilgan oydan <strong class="highlight">keyingi oyning 1-sanasidan</strong>
+                    boshlanadi.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: Soliq kodeksi bo‘yicha amortizatsiya normalari -->
+        <div class="slide" id="slide-5">
+            <h2>Soliq kodeksi bo‘yicha normalar</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <p style="text-align: center; font-size: 1.3rem; margin-bottom: 20px;">Soliq kodeksining 306-moddasiga
+                    ko‘ra, nomoddiy aktivlar amortizatsiyasi quyidagicha cheklanishi mumkin:</p>
+                <div class="calc-step"
+                    style="background: rgba(210, 255, 40, 0.1); border-left: 5px solid var(--primary-green);">
+                    <strong class="highlight" style="font-size: 1.4rem;">1. Agar xizmat muddati ma'lum
+                        bo'lsa:</strong><br>
+                    (shartnoma yoki litsenziyada ko'rsatilgan bo'lsa) — aynan shu muddat bo'yicha amortizatsiya
+                    qilinadi.
+                </div>
+                <div class="calc-step"
+                    style="background: rgba(255, 255, 255, 0.05); border-left: 5px solid var(--text-muted);">
+                    <strong class="highlight" style="font-size: 1.4rem;">2. Agar muddat ma'lum bo'lmasa:</strong><br>
+                    <strong class="highlight">10%</strong> yillik stavka bilan amortizatsiya qilinadi (lekin 5 yildan
+                    kam bo'lmagan muddatda).
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: Darsdan olingan natijalar -->
+        <div class="slide" id="slide-6">
+            <h2>📊 Darsdan olingan natijalar</h2>
+            <div class="glass-box" style="margin-top: 20px;">
+                <div class="calc-step">
+                    <strong class="highlight">1. NA mohiyatini tushunish:</strong><br>
+                    Qo'limiz bilan ushlay olmaydigan, lekin korxonaga 1 yildan ko'p vaqt daromad keltiruvchi patent,
+                    brend, 1C dasturi kabi narsalar nomoddiy aktivligini bildik.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">2. Qoidalari (BHMS va SK):</strong><br>
+                    Ularga 7-sonli BHMS orqali ishlov berilishi va qiymatini xarajatga olib borish amalda
+                    "amortizatsiya" termini sifatida qo'llanilishi o'rganildi.
+                </div>
+                <div class="calc-step">
+                    <strong class="highlight">3. Amortizatsiyani hisoblash tartibi:</strong><br>
+                    Vaqti aniq NA o'z muddatida, vaqti noma'lumlari esa 10% (5 yildan kam bo'lmagan holda) stavka
+                    asosida xarajatga chiqarilishini tushundik.
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: Yakun -->
+        <div class="slide" id="slide-7">
+            <div class="bg-shape bg-shape-1" style="animation: pulse 3s infinite;"></div>
+            <div class="bg-shape bg-shape-2" style="animation: pulse 3s infinite reverse;"></div>
+            <h1 style="text-align: center; line-height: 1.2;">
+                O'SISHDAN<br>
+                <span
+                    style="color: var(--primary-green); -webkit-text-fill-color: var(--primary-green);">TO'XTAMANG!</span>
+                🚀
+            </h1>
+            <p style="font-size: 1.2rem; color: var(--primary-green); margin-top: 20px; opacity: 0.6;">DARS TUGADI</p>
+            <canvas id="fireworks"
+                style="position: absolute; top:0; left:0; width:100%; height:100%; z-index:-1; pointer-events:none;"></canvas>
+        </div>
+
+    </div>
+
+    <!-- Controls -->
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="controls">
+        <div class="control-btn" onclick="prevSlide()">❮</div>
+        <div class="control-btn" onclick="nextSlide()">❯</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
